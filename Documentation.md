@@ -23,12 +23,12 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-If your environment is based on dashoboards being published in a different server, than this extension will help you to publish your changes from your DEV to PROD
+If your environment is based on dashboards being published in a different server(PROD), than this extension will help you to publish your changes from your DEV(Analysis machine) to PROD
 
 <a name="AIPcompatibility"></a>
 ## CAST AIP compatibility
 
-This extension is tested on 8.3.5
+This extension is tested on 8.3.6
 
 <a name="SupportedDBMS"></a>
 ## Supported DBMS servers
