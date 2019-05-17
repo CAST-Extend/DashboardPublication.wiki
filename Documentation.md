@@ -83,8 +83,8 @@ add any if known enhancement
 
 <a name="VR"></a>
 ## Versions
-Version 1.0.2 Added Bat tool file 
+Version 1.0.0 Added Bat tool file 
 
 <a name="RN"></a>
 ##  Release Notes
-Version 1.0.3 Updated Report name 
+Version 1.0.0 Updated Report name 
