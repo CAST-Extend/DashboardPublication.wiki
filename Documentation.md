@@ -80,9 +80,6 @@ The output will be shown in "Execute" tab of CMS in "Reports and Logs" section w
 ## Limitations and potential enhancements
 add any if known enhancement
 
-<a name="VR"></a>
-## Versions
-Version 1.0.0 Added Bat tool file 
 
 <a name="RN"></a>
 ##  Release Notes
