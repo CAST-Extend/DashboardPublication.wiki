@@ -84,3 +84,8 @@ add any if known enhancement
 <a name="RN"></a>
 ##  Release Notes
 Version 1.0.0 Updated Report name 
+
+
+<a name="VR"></a>
+##  Version
+Dashboard Publisher Version 1.0.0 
